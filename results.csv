@@ -5,3 +5,7 @@ jd_03.txt,Web Developer,5,"JavaScript, Python, REST APIs","TypeScript, PHP, Word
 jd_04.txt,Artificial Intelligence Engineer,2,Python,"Machine Learning, Deep Learning, Generative AI, Large Language Models (LLM), NLP, Computer Vision, TensorFlow, PyTorch, Scikit-learn, Prompt Engineering, RAG, Vector Databases, LangChain, LlamaIndex, Hugging Face, OpenAI API, Anthropic API"
 jd_05.txt,Software Engineer,8,"Python, JavaScript, SQL, REST APIs, JSON, Django, MySQL, Selenium, pytest, Test Automation, Functional Testing, Defect Reporting, SDLC, Git, GitHub","Java, C#, C++, Go, Data Structures, Algorithms, Object-Oriented Programming, CI/CD Processes, Cloud Platforms"
 jd_06.txt,Technical Support Executive,1,,"Technical Support, Customer Support, Troubleshooting, Hardware and Software Support, Network Troubleshooting, Chat Support, Technical Voice Process, Communication Skills"
+jd_07.txt,AS400 Developer,2,JavaScript,"Java, Node js, IBM AS400 iSeries, RPGLE, ILE, CLLE, SQLRPGLE"
+jd_08.txt,Quality Engineer – Test Automation,8.5,"Python, Selenium, Test Automation, Functional Testing, SDLC, REST APIs, Git","Integration Testing, Regression Testing, CI/CD, Agile/Scrum"
+jd_09.txt,AI / AR/VR Engineer,2,Python,"C# or C++, AR/VR Development, Unity3D or Unreal Engine, Computer Vision, Machine Learning, ComfyUI, Stable Diffusion, 3D Modeling, Prompt Engineering"
+jd_10.txt,Frontend Engineer,3,"JavaScript, REST APIs","React, Next.js, Node.js, HTML, CSS, Figma, Unit Testing"
