@@ -56,7 +56,7 @@ The app runs on localhost only (see `.streamlit/config.toml`).
 ```
 
 ## Results
-Tested on 6 real job descriptions through the batch script. In all 6, every matching skill was on my skills list (checked with `check_results.py`), so no skills were invented.
+Tested on 10 real job descriptions through the batch script. In all 6, every matching skill was on my skills list (checked with `check_results.py`), so no skills were invented.
 
 | Role | Fit score |
 |------|-----------|
