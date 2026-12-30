@@ -66,6 +66,10 @@ Tested on 10 real job descriptions through the batch script. In all 6, every mat
 | Artificial Intelligence Engineer | 2 |
 | Software Engineer | 8 |
 | Technical Support Executive | 1 |
+| AS400 Developer | 2 |
+| Quality Engineer (Test Automation) | 8.5 |
+| AI / AR/VR Engineer | 2 |
+| Frontend Engineer | 3 |
 
 The scores separate well-matched roles from poorly matched ones, but the same job can score differently between runs, so the score is a rough signal. 4 more job descriptions will be run when the free API quota resets.
 
