@@ -71,8 +71,7 @@ Tested on 10 real job descriptions through the batch script. In all 6, every mat
 | AI / AR/VR Engineer | 2 |
 | Frontend Engineer | 3 |
 
-The scores separate well-matched roles from poorly matched ones, but the same job can score differently between runs, so the score is a rough signal. 4 more job descriptions will be run when the free API quota resets.
-
+The scores separate well-matched roles from poorly matched ones, but the same job can score differently between runs, so the score is a rough signal.
 ## Failures and fixes
 - **Answers on empty input:** the model returned confident results for empty files. Fix: input validation in the agent, and the batch script skips files under 200 characters.
 - **Wrong "missing" skill:** the model listed Test Automation as missing although my skills included Selenium and pytest. Cause: my skills file was too thin. Fix: expanded the skills data and re-ran; the score moved from 8 to 8.5.
